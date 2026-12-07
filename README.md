@@ -84,6 +84,8 @@ Për secilin program ka edhe një **bllok diagram** (skedar `.png`) që tregon h
 | `numro_minutat_bllok_diagrami.png` | Bllok diagrami i programit `numro_minutat.cpp`, në dy pjesë: për funksionin `llogarit_minutat` dhe për funksionin `main`. |
 | `zanoret.cpp` | Funksioni `NumroZanoret` numëron zanoret në një tekst (`string`): me dy cikle `for` të ndërfutura krahason secilën shkronjë të tekstit me 14 zanoret e vargut `zanoret` dhe, kur e gjen, rrit numëruesin `c` dhe e ndërpret ciklin e brendshëm me `break`. Mesazhi `TEST` tregon sa herë ekzekutohet cikli i brendshëm. Funksioni `main` shtyp numrin e zanoreve në tekstin `"Olti dhe Leoni"`. |
 | `zanoret_bllok_diagrami.png` | Bllok diagrami i programit `zanoret.cpp`, në dy pjesë: për funksionin `NumroZanoret` dhe për funksionin `main`. |
+| `ProgramiKonferenca.cpp` | Shembull me strukturën `Konferenca` (`emri`, `nr_pjesemarresve`, `nr_prezantuesve`) dhe funksionet e saj: `NumroFjalet` numëron hapësirat në emër dhe kthen numrin e fjalëve (`rez + 1`); `Krahaso` shtyp nëse ka më shumë pjesëmarrës, më shumë prezantues apo numër të barabartë; `NumriShifrave` numëron shifrat e një numri me pjesëtim të njëpasnjëshëm me 10; `NumroShkronjat` kthen përmes parametrave referencë numrin e zanoreve (duke krahasuar me 14 zanoret, me `continue` për hapësirat dhe `break` kur gjendet zanorja) dhe të bashkëtingëlloreve. Funksioni `main` krijon konferencën `"Practice and Theory of Automated Timetabling"` dhe shtyp të gjitha rezultatet. |
+| `ProgramiKonferenca_bllok_diagrami.png` | Bllok diagrami i programit `ProgramiKonferenca.cpp`, në pesë pjesë: për funksionet `NumroFjalet`, `Krahaso`, `NumriShifrave` dhe `NumroShkronjat` të strukturës dhe në fund për funksionin `main`. |
 
 ## Si të ekzekutohen shembujt
 
