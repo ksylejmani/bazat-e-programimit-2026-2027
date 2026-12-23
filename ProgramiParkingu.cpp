@@ -74,7 +74,7 @@ int main(){
     p.largoVeturen();
     cout<<"Perqindja e zene: "<<p.perqindjaEZene()<<"%"<<endl;
     cout<<"Eshte mbi gjysmen: "<<p.eshteMbiGjysmen()<<endl;
-    ParkinguIAutorizuar pa("Te Parlamenti",5,"4z",10);
+    ParkinguIAutorizuar pa("Te Parlamenti",5,"4z",8);
     
     pa.parkoVeturen();
     pa.parkoVeturen();
